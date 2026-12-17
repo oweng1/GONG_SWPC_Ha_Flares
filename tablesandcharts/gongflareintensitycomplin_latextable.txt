@@ -1,0 +1,17 @@
+\begin{table}
+\tiny
+\setlength{\tabcolsep}{4pt} % Reduces horizontal padding (default is 6pt)
+\caption{GONG H\textalpha\ site flare intensity comparison regression statistics for 2010 to 2025. The fit is created for $y=mx+b$ where y and x are the flare intensities being compared (linear fit). $n$ is the number of points in the comparison, $m$ is the gradient, $S_m$ is the standard error in the gradient, $t_m$ and $p_m$ are the t-score and p-value for the gradient being equal to one, $b$ is the intercept, $S_b$ is the standard error in the intercept, $t_b$ and $p_b$ are the t-score and p-value for the intercept being equal to one, $S_e$ is the standard error and $r$ is the correlation coefficient.Note that for the t-scores there are $n-2$ degrees of freedom.}
+\label{tab:gongsiteintensitylinfit}
+\begin{tabular}{c | r | r r r r | r r r r | r r}
+\hline
+Sites & $n$ & $m$ & $S_m$ & $t_m$ & $p_m$ & $b$ & $S_b$ & $t_b$ & $p_b$ & $S_e$ & $r$ \\
+\hline
+CT vs BB & 1260 & 0.674 & 0.026 &  -12.75 & $<0.0001$ &   7.191 &  0.506 &   14.21 & $<0.0001$ &   4.0 & 0.597 \\
+TD vs CT & 1232 & 0.500 & 0.012 &  -41.75 & $<0.0001$ &   7.649 &  0.255 &   29.98 & $<0.0001$ &   1.9 & 0.766 \\
+UD vs TD & 403 & 0.616 & 0.028 &  -13.60 & $<0.0001$ &   6.902 &  0.566 &   12.20 & $<0.0001$ &   2.5 & 0.736 \\
+LE vs UD & 1327 & 0.932 & 0.024 &   -2.87 & 0.0042 &   3.008 &  0.446 &    6.74 & $<0.0001$ &   2.9 & 0.731 \\
+ML vs LE & 505 & 0.804 & 0.017 &  -11.43 & $<0.0001$ &   2.944 &  0.342 &    8.60 & $<0.0001$ &   1.6 & 0.902 \\
+BB vs ML & 921 & 0.910 & 0.023 &   -3.95 & 0.0001 &   2.275 &  0.447 &    5.09 & $<0.0001$ &   2.8 & 0.795 \\
+\end{tabular}
+\end{table}

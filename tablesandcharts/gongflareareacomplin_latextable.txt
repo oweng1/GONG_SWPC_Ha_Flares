@@ -1,0 +1,18 @@
+\begin{table}
+\tiny
+\setlength{\tabcolsep}{4pt} % Reduces horizontal padding (default is 6pt)
+\caption{GONG H\textalpha\ site flare area comparison regression statistics for 2010 to 2025. The fit is created for $y=mx+b$ where y and x are the flare areas being compared (linear fit). $n$ is the number of points in the comparison, $m$ is the gradient, $S_m$ is the standard error in the gradient, $t_m$ and $p_m$ are the t-score and p-value for the gradient being equal to one, $b$ is the intercept, $S_b$ is the standard error in the intercept, $t_b$ and $p_b$ are the t-score and p-value for the intercept being equal to one, $S_e$ is the standard error and $r$ is the correlation coefficient. Note that for the t-scores there are $n-2$ degrees of freedom.}
+\label{tab:gongsitearealinfit}
+\begin{tabular}{c | r | r r r r | r r r r | r r}
+\hline
+Sites & $n$ & $m$ & $S_m$ & $t_m$ & $p_m$ & $b$ & $S_b$ & $t_b$ & $p_b$ & $S_e$ & $r$ \\
+\hline
+CT vs BB & 1260 & 1.065 & 0.033 &    1.98 & 0.0475 &   51.789 &   5.620 &    9.21 & $<0.0001$ & 168.6 & 0.676 \\
+TD vs CT & 1232 & 0.485 & 0.009 &  -57.00 & $<0.0001$ &    4.581 &   2.662 &    1.72 & 0.0855 &  77.6 & 0.837 \\
+UD vs TD & 403 & 0.882 & 0.027 &   -4.44 & $<0.0001$ &   15.146 &   4.946 &    3.06 & 0.0023 &  82.5 & 0.857 \\
+LE vs UD & 1327 & 1.151 & 0.023 &    6.64 & $<0.0001$ &   47.346 &   4.263 &   11.11 & $<0.0001$ & 137.0 & 0.812 \\
+ML vs LE & 505 & 0.805 & 0.020 &   -9.87 & $<0.0001$ &    6.831 &   3.713 &    1.84 & 0.0664 &  69.2 & 0.876 \\
+BB vs ML & 921 & 0.650 & 0.024 &  -14.37 & $<0.0001$ &   28.588 &   4.747 &    6.02 & $<0.0001$ & 121.3 & 0.661 \\
+\hline
+\end{tabular}
+\end{table}

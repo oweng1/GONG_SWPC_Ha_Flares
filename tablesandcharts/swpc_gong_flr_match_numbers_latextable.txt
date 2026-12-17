@@ -1,0 +1,16 @@
+\begin{table}
+\caption{SWPC and GONG H\textalpha\ flare location matches for 2010 to 2025. The SWPC column is the number of flares that occured for which there is a GONG image and the GONG Matches column is the number of GONG flares that occured. within 5 degrees heliographic degrees of the SWPC flares at the same time.\% Matches is the percent matches of GONG to SWPC flares.}
+\label{tab:percentswpcgongmatches}
+\begin{tabular}{c | r r r}
+\hline
+Site & SWPC Flares & GONG Flares & \% Matches \\
+\hline
+Big Bear & 6838 & 2678 & 39.2 \\
+Cerro Tololo & 7406 & 5007 & 67.6 \\
+Learmonth & 8615 & 5358 & 62.2 \\
+Mauna Loa & 3177 & 1863 & 58.6 \\
+Teide & 8809 & 3008 & 34.1 \\
+Udaipur & 5088 & 1971 & 38.7 \\
+\hline
+\end{tabular}
+\end{table}
