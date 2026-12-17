@@ -1,0 +1,7 @@
+eventpath=/home/owen/pidisk/data/events/
+gongpath=/home/owen/halpha/
+resultspath=/home/owen/pidisk/fortran/gong/halpha/peakflrcomp/
+temppath=/home/owen/ramdrv/
+plotpath=/home/owen/pidisk/fortran/gong/halpha/tablesandcharts/
+startdt=2010-01-01
+enddt=2025-12-31
